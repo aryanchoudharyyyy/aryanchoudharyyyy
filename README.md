@@ -99,6 +99,7 @@ I enjoy solving DSA problems more than watching movies.
 - HTML
 - CSS
 - JavaScript
+- React
 
 
 ## 🧰 Tools
